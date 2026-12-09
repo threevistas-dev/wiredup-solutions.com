@@ -3498,11 +3498,20 @@ textarea.form-control {
 }
 
 @media (max-width: 1200px) {
+
   .btn,
   .header-call-btn,
   .btn-submit-form {
     font-size: 13px;
     padding: 5px 14px;
+  }
+
+  .site-logo {
+    max-width: 210px;
+  }
+
+  .nav-link {
+    font-size: 16px;
   }
 }
 
